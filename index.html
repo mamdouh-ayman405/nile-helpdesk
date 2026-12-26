@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1b2027">
+<title>مطبعة النيل — أول يوم</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- ============ المكتب ============ -->
+  <section id="office" class="screen office">
+    <div class="scene" id="scene">
+      <div class="floor" id="floor"></div>
+      <div id="props"></div>
+      <div id="player" class="player"><div class="sprite" id="sprite"></div></div>
+      <div id="bubble" class="bubble hidden"></div>
+    </div>
+    <header class="hud">
+      <div class="hud-side">
+        <span class="chip" id="hud-trial">—</span>
+      </div>
+      <div class="hud-side">
+        <span class="chip chip-points" id="hud-points">0 نقطة</span>
+      </div>
+    </header>
+    <div class="placard hidden" id="placard">
+      <div class="pl-name"></div>
+      <button class="pl-act"></button>
+    </div>
+    <div class="hint" id="hint">امشي على الأرضية واضغط على أي حد</div>
+  </section>
+
+  <!-- ============ الجهاز على المكتب ============ -->
+  <section id="case" class="screen case-screen hidden">
+    <header class="case-top">
+      <button class="btn ghost" id="case-back">→ المكتب</button>
+      <div class="case-who"><strong id="case-who"></strong><span class="ltr" id="case-pc"></span></div>
+      <button class="btn ghost" id="case-guide">دليل الأعطال</button>
+    </header>
+    <p class="case-fault" id="case-fault"></p>
+    <p class="case-hint" id="case-hint"></p>
+    <div class="rp-stage shut" id="rp-stage"></div>
+    <div class="rp-trayhost" id="rp-trayhost"></div>
+    <div class="rp-boxhost" id="rp-boxhost"></div>
+    <div class="case-foot">
+      <button class="btn hidden" id="case-close">اقفل الغطا</button>
+      <button class="btn amber" id="case-power" disabled>شغّل الجهاز</button>
+    </div>
+  </section>
+
+  <div id="toast" class="toast hidden"></div>
+</div>
+
+<script src="engine/progress.js"></script>
+<script src="content/parts.js"></script>
+<script src="content/faults.js"></script>
+<script src="content/people.js"></script>
+<script src="content/art.js"></script>
+<script src="content/room.js"></script>
+<script src="shell/ui.js"></script>
+<script src="shell/art.js"></script>
+<script src="engine/play.js"></script>
+<script src="shell/office.js"></script>
+<script src="shell/case.js"></script>
+<script src="shell/main.js"></script>
+</body>
+</html>
